@@ -1,0 +1,6 @@
+GeoID,GeoType,TimePeriodID,Value,CI,Note,GeoTypeDesc,Geography,Lat,Long,TimePeriod,Indicator
+1,Borough,300,57.1708,,,Borough,Bronx,40.8526,-73.8665,2017-21,Rent-burdened households: Percent (%)
+2,Borough,300,50.1171,,,Borough,Brooklyn,40.6447,-73.9479,2017-21,Rent-burdened households: Percent (%)
+3,Borough,300,43.6291,,,Borough,Manhattan,40.7772,-73.9672,2017-21,Rent-burdened households: Percent (%)
+4,Borough,300,50.0637,,,Borough,Queens,40.7076,-73.8185,2017-21,Rent-burdened households: Percent (%)
+5,Borough,300,48.8143,,,Borough,Staten Island,40.5808,-74.1534,2017-21,Rent-burdened households: Percent (%)
